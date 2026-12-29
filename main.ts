@@ -1,1 +1,2 @@
-require('fs').writeFileSync(('/input/'+require('fs').readdirSync('/input')).replace(/in/g,'out'),require('fs').readFileSync('/input/'+require('fs').readdirSync('/input'),'utf8').replace(/[a-zA-Z]/g,c=>String.fromCharCode(c.charCodeAt(0)^32)))
+require('fs').writeFileSync(('/input/'+require('fs').readdirSync('/input')).replace(/in/g,'out'),
+require('fs').readFileSync('/input/'+require('fs').readdirSync('/input'),'utf8').replace(/[a-zA-Z]/g,c=>String.fromCharCode(c.charCodeAt(0)^32)));
